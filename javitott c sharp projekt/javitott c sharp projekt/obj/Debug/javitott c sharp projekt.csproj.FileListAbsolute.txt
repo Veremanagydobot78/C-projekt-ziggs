@@ -1,0 +1,7 @@
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\bin\Debug\javitott c sharp projekt.exe.config
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\bin\Debug\javitott c sharp projekt.exe
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\bin\Debug\javitott c sharp projekt.pdb
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\obj\Debug\javitott c sharp projekt.csproj.AssemblyReference.cache
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\obj\Debug\javitott c sharp projekt.csproj.CoreCompileInputs.cache
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\obj\Debug\javitott c sharp projekt.exe
+C:\Users\Zsombor\Desktop\objektum orientalt\javitott c sharp projekt\javitott c sharp projekt\obj\Debug\javitott c sharp projekt.pdb
